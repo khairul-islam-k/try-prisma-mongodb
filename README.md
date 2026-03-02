@@ -14,6 +14,13 @@ npm install prisma@6.19 @prisma/client@6.19
 
 #prisma
 npm install prisma@6.19 @types/node --save-dev 
-```
 
+# a single file run
+$ npx tsx index.ts
+
+# or
+ $ npx tsc
+ $ node dist/index.js
+
+```
 ---

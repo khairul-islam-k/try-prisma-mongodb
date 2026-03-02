@@ -1,14 +1,16 @@
-import { prisma } from './lib/prisma';
+// duitai hobe
+import { prisma } from './lib/prisma.js';
+// import { prisma } from './lib/prisma.js';
 
 async function main() {
   // Create a new user with a post
-  // const user = await prisma.user.create({
-  //   data: {
-  //     name: 'Alice',
-  //     email: 'khairul@gmail.com',
-  //   }
-  // })
-  // console.log('Created user:', user)
+  const user = await prisma.user.create({
+    data: {
+      name: 'Alice',
+      email: 'kham@Khadim.com',
+    }
+  })
+  console.log('Created user:', user)
 
   // Fetch all users with their posts
   // const users = await prisma.user.findMany();
@@ -36,10 +38,10 @@ async function main() {
   // console.log(updateUser);
 
   // Delete operation
-  const deleteUser = await prisma.user.delete({
-    where: {id: '698c6c0bc8263a0f6d8ed205'}
-  })
-  console.log(deleteUser);
+  // const deleteUser = await prisma.user.delete({
+  //   where: {id: '698c6c0bc8263a0f6d8ed205'}
+  // })
+  // console.log(deleteUser);
 
 }
 
